@@ -57,3 +57,23 @@
 .bug-case [role="status"] { min-height: 1.75em; }
 .booking-rule { padding: 12px; background: #091321; border-radius: 8px; color: #8ae6c9; }
 .booking-options label { display: flex; margin-right: 0; }
+
+.web-stepper .step small { display: inline; }
+.web-stepper .step span { flex: 0 0 24px; }
+.web-panel h3 { margin-top: 0; }
+.web-options label { display: flex; margin: 0; }
+.web-options label + label { margin-top: 8px; }
+.web-address { flex-wrap: wrap; gap: 8px; cursor: pointer; }
+.web-address code { overflow-wrap: anywhere; }
+.web-options input { accent-color: #80e5c5; flex-shrink: 0; }
+.web-traced { display: inline-flex; gap: 4px; align-items: center; margin-left: auto; color: #8cebcf; font-size: 12px; }
+.web-trace { list-style: none; padding: 0; margin: 0; }
+.web-trace li { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; color: #9bb2c9; }
+.web-trace li + li { border-top: 1px solid #2a4055; }
+.web-trace li.revealed { color: #eaf2fa; }
+.web-trace li strong { display: block; padding-top: 7px; }
+.web-trace li p { margin: 4px 0 0; }
+.web-trace-icon { display: grid; flex: 0 0 34px; width: 34px; height: 34px; place-items: center; border-radius: 8px; background: #1b2e42; }
+.web-trace .revealed .web-trace-icon { background: #1b3a43; color: #8cebcf; }
+.web-announcement { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.web-done-actions { margin-top: 24px; }
