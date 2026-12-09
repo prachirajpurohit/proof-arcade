@@ -77,3 +77,17 @@
 .web-trace .revealed .web-trace-icon { background: #1b3a43; color: #8cebcf; }
 .web-announcement { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .web-done-actions { margin-top: 24px; }
+
+.machine-rules { display: grid; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.machine-rule-number { color: #8cebcf; font-size: 13px; font-weight: 800; }
+.machine-controls { display: flex; gap: 4px; }
+.machine-controls button { display: grid; width: 36px; height: 36px; padding: 0; place-items: center; }
+.machine-controls [aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+.machine-case { row-gap: 0; }
+.machine-case + .machine-case { margin-top: 8px; }
+.machine-case h4 { margin: 0; }
+.machine-case .secondary { padding: 8px 14px; }
+.machine-case .machine-result { flex-basis: 100%; min-height: 0; }
+.machine-result p { margin: 8px 0 0; }
+.machine-case .machine-pass { color: #8cebcf; }
+.machine-case .machine-fail { color: #f3c48d; }
